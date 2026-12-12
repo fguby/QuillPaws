@@ -1,0 +1,73 @@
+{
+  "format": "gaoya.library",
+  "version": 1,
+  "title": "不落的雪",
+  "summary": "北城停雪的第一夜，修钟师叶迟与守塔人许青找回了昨日的钟声。",
+  "world": [
+    {
+      "name": "钟塔与降雪",
+      "content": "每逢整点，钟塔会替城里的人存下一段记忆。",
+      "chapter": 1
+    }
+  ],
+  "characters": [
+    {
+      "name": "叶迟",
+      "content": "在城南修钟，习惯先拨慢一分钟。",
+      "chapter": 1
+    },
+    {
+      "name": "许青",
+      "content": "守塔人，记得每一场雪停下的时辰。",
+      "chapter": 1
+    }
+  ],
+  "events": [
+    {
+      "name": "停雪之夜",
+      "content": "叶迟在钟摆下拾到一只老旧的铜铃。",
+      "chapter": 1
+    }
+  ],
+  "relationships": [
+    {
+      "from": "许青",
+      "to": "叶迟",
+      "label": "师徒",
+      "chapter": 1
+    }
+  ],
+  "threads": [
+    {
+      "name": "不响的铜铃",
+      "content": "铜铃内壁刻着尚未到来的日期。",
+      "chapter": 1,
+      "resolvedChapter": 2,
+      "resolution": "在刻下的日期，两人听见了昨日的钟声。"
+    }
+  ],
+  "memories": [
+    {
+      "character": "叶迟",
+      "content": "许青交给我的铜铃不能在整点摇响。",
+      "chapter": 1,
+      "untilChapter": 2
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "summary": "叶迟进塔，在钟摆下拾到铜铃。"
+    },
+    {
+      "chapter": 2,
+      "summary": "铃声找回了昨日丢失的记忆。"
+    }
+  ],
+  "materials": [
+    {
+      "name": "文风观察",
+      "content": "以钟摆和落雪记录时间，人物的秘密通过动作显露。"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "稿芽资料同步"
+  short_description: "整理小说设定和章节线索，校验资料包并投递到稿芽供作者预览"
+  default_prompt: "使用 $gaoya-sync 将我指定的章节整理成稿芽资料包，列出设定和伏笔，先校验并让我预览。"

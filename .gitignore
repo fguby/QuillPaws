@@ -1,0 +1,16 @@
+._*
+.DS_Store
+node_modules/
+dist/
+*.log
+*.bak
+*.zip
+.env*
+*.key
+*.pem
+*.gaoya.json
+!skills/gaoya-sync/references/example.gaoya.json
+provider.json
+workspace.json*
+AgentInbox/
+AgentTickets/
